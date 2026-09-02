@@ -120,10 +120,12 @@ button {
   display: flex;
   align-items: center;
   padding: 100px 20px 40px;
+
 }
 
 .hero-section .content {
   max-width: 760px;
+  margin-left: 120px;
 }
 
 .eyebrow {
@@ -284,7 +286,7 @@ button {
 .section-subtitle,
 .portfolio-subtitle,
 .process-subtitle,
-.service-detail > p {
+.service-detail>p {
   max-width: 680px;
   margin: 0 auto 50px;
   color: var(--muted-2);

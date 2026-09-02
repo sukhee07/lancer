@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import logo from '../../assets/itslancer/logo.jpg'
+import logo from '../../assets/itslancer/logo.png'
 import { navItems } from '../../data/data'
 
 function Header({ navigate }) {
